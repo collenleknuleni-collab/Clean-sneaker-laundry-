@@ -1,0 +1,6 @@
+{
+  "name": "CLEAN SNEAKER LAUNDRY",
+  "description": "WE CLEAN. YOU FLEX. Professional sneaker cleaning, restoration, sole whitening, and care packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
